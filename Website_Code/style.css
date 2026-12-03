@@ -53,3 +53,7 @@ nav a:hover{
 .row{
   flex-direction: row;
 }
+
+li{
+  font-size: 20px;
+}
