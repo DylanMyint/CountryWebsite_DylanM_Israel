@@ -5,7 +5,7 @@ html, body{
 }
 a{
   text-decoration:none;
-  color:blue;
+  color: blue;
 }
 
 
@@ -29,12 +29,12 @@ nav a{
   transition:0.5s
 }
 nav a:hover{
-    background-color:blue;
+    background-color:#3360C6;
     color:white;
     transition:0.5s;
 }
 #banner{
-  background-color:blue;
+  background-color:#0038B8;
   color:white;
   padding:20px;
 }
@@ -45,7 +45,7 @@ nav a:hover{
   padding:50px;
 }
 #footer{
-  background-color:blue;
+  background-color:#0038B8;
   color:white;
   padding:20px;
 }
@@ -56,4 +56,28 @@ nav a:hover{
 
 li{
   font-size: 20px;
+}
+
+img{
+  padding: 25px;
+}
+
+#firstGallery{
+  justify-content: center;
+  align-items: center;
+}
+
+#secondGallery{
+  justify-content: center;
+  align-items: center;
+}
+
+#firstGallery img:hover{
+  filter: invert(100%);
+  transition: 1s;
+}
+
+#secondGallery img:hover{
+  filter: hue-rotate(9000000000deg);
+  transition: 600s;
 }
