@@ -78,6 +78,6 @@ img{
 }
 
 #secondGallery img:hover{
-  filter: hue-rotate(9000000000deg);
-  transition: 600s;
+  filter: hue-rotate(900deg);
+  transition: 1s;
 }
