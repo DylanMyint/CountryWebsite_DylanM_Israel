@@ -59,7 +59,7 @@ li{
 }
 
 img{
-  padding: 25px;
+  padding: 15px;
 }
 
 #firstGallery{
@@ -72,12 +72,30 @@ img{
   align-items: center;
 }
 
-#firstGallery img:hover{
+.set1 img:hover{
   filter: invert(100%);
   transition: 1s;
 }
 
-#secondGallery img:hover{
-  filter: hue-rotate(900deg);
+.set2 img:hover{
+  filter: saturate(700%);
   transition: 1s;
+}
+
+.set3 img:hover{
+  filter: grayscale(100%);
+  transition: 1s;
+}
+
+.set4 img:hover{
+  filter: hue-rotate(9000deg);
+  transition: 5s;
+}
+
+.foodtext{
+  font-size: 30px;
+}
+
+.historytext{
+  font-size: 30px;
 }
